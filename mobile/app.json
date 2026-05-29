@@ -1,0 +1,29 @@
+{
+  "expo": {
+    "name": "Ping!",
+    "slug": "ping-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#070709"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.vibe.pingapp"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#070709"
+      },
+      "package": "com.vibe.pingapp"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    }
+  }
+}
